@@ -130,13 +130,3 @@ python inference.py --all --model saved_model/best_model.pth
 | Loss Function | CrossEntropyLoss with label smoothing (0.1) |
 
 ---
-
-## GitHub Repository
-
-```bash
-git init
-git add .
-git commit -m "Deep Learning CNN Classifier with Transfer Learning"
-git remote add origin https://github.com/Hima-bindhu123/dl-classifier.git
-git push -u origin main
-```
